@@ -6,6 +6,8 @@
 
 ## [Unreleased]
 
+- 去掉指向已删文件的引用：`qtdata/connect/email.md` 不存在，「首要范例」整节与 qtdata 页的订单邮件工作流一行一并删除
+
 ### Added
 
 - qtclass/practice/：教学实践操作准则与三份工作流程（任务确认、激励规则、协作结算），自教学实践章程的维护要点与附件迁入；myst.yml 挂载
