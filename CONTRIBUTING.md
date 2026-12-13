@@ -12,7 +12,7 @@ Fork 仓库后，创建分支进行修改，提交时遵循 Git 提交规范，�
 
 遵循量潮科技文档格式标准：删除不必要的格式元素，优先用段落和标题；能用列表就不表格，能用文字就不列表；全文格式元素尽量少；同一概念全程使用相同名称。
 
-格式标准详见：https://github.com/quanttide/quanttide-specification-of-business-entity/blob/v0.1.1/docs/format.md
+格式标准详见：https://github.com/quanttide/quanttide-bylaw-of-document-engineering/blob/main/format/index.md
 
 手册文档应该极简：只说怎么做，不解释为什么；引用而非重复规范内容；版本化链接，一句话说明更新方法。
 

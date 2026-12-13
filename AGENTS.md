@@ -10,7 +10,7 @@
 
 遵循量潮科技工程标准规范（v0.1.1）：
 
-- 文档格式标准：https://github.com/quanttide/quanttide-specification-of-business-entity/blob/v0.1.1/docs/format.md
+- 文档格式标准：https://github.com/quanttide/quanttide-bylaw-of-document-engineering/blob/main/format/index.md
 - 版本发布标准：https://github.com/quanttide/quanttide-specification-of-business-entity/blob/v0.1.1/devops/release.md
 - Git使用标准：https://github.com/quanttide/quanttide-specification-of-business-entity/blob/v0.1.1/devops/git.md
 - Git仓库标准：https://github.com/quanttide/quanttide-specification-of-business-entity/blob/v0.1.1/asset/type/git_repo.md
